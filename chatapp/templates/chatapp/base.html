@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body>
+    <!-- <nav class="shadow-lg px-3 px-2.5">
+        <div class="container flex flex-wrap justify-between mx-auto">
+            <a class="flex items-center" href="">
+                <img class="h-9 mr-3" src="https://cdn2.iconfinder.com/data/icons/custom-ios-14-1/60/Mail-128.png" alt="">
+                <span class="self-center text-4xl font-semibold">Chats App</span>
+            </a>
+
+            <div class="w-full block w-auto">
+                <ul class="flex flex-row p-4 mt-4 border rounded-lg border-grau-100 bg-blue-50">
+                    <li>
+                        <a class="block py-2 pl-3 pr-4 rounded bg-blue-700 text-white" href="">Rooms</a>
+                    </li>
+                    <li>
+                        <a class="block py-2 pl-3 pr-4 rounded" href="">About</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav> -->
+
+
+
+    <nav class="shadow-lg px-4 py-2 bg-blue-50">
+        <div class="container mx-auto flex justify-between items-center">
+        <!-- Left Section: Logo + Title -->
+        <a class="flex items-center space-x-2" href="#">
+            <img class="h-9" src="https://cdn2.iconfinder.com/data/icons/custom-ios-14-1/60/Mail-128.png" alt="">
+            <span class="text-2xl font-semibold">Chats App</span>
+        </a>
+
+        <!-- Right Section: Navigation Links -->
+        <ul class="flex space-x-6">
+            <li>
+            <a class="py-2 px-4 rounded bg-blue-700 text-white hover:bg-blue-800" href="#">Rooms</a>
+            </li>
+            <li>
+            <a class="py-2 px-4 rounded text-gray-700 hover:text-blue-700" href="#">About</a>
+            </li>
+        </ul>
+        </div>
+    </nav>
+    {% block body %}
+    {% endblock %}
+</body>
+</html>
+
+
+
